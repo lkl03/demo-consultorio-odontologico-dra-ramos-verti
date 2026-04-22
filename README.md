@@ -1,2 +1,7 @@
-# demo-consultorio-odontologico-dra-ramos-verti
-Demo web para Consultorio Odontológico Dra. Ramos Vértiz — diseñada por eterlab.
+# Consultorio Odontológico Dra. Ramos Vértiz
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
